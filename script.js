@@ -257,7 +257,7 @@ document.addEventListener('DOMContentLoaded', () => {
             total_amount: total
         };
 
-        const transaction_uuid = `cakeshop-${Date.now()}-${productId}`; // Changed prefix
+        const transaction_uuid = `sweetbliss-${Date.now()}-${productId}`; // UPDATED
         const signature = createEsewaSignature(esewaConfig, transaction_uuid);
 
         document.getElementById('amount').value = esewaConfig.amount;
